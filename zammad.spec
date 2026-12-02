@@ -4,7 +4,7 @@
 
 Summary:	Helpdesk and customer support
 Name:		zammad
-Version:	7.3.0
+Version:	7.3.1
 Release:	1
 License:	AGPL-3.0-only
 Group:		Applications/Productivity
