@@ -49,7 +49,6 @@ Patch1:		zammad-%{version}-pg-prerelease.patch
 
 BuildRequires:	ruby
 BuildRequires:	ruby-devel
-BuildRequires:	clang
 BuildRequires:	make
 BuildRequires:	pkgconfig(libxml-2.0)
 BuildRequires:	pkgconfig(libxslt)
