@@ -5,7 +5,7 @@
 Summary:	Helpdesk and customer support
 Name:		zammad
 Version:	7.3.1
-Release:	1
+Release:	2
 License:	AGPL-3.0-only
 Group:		Applications/Productivity
 URL:		https://zammad.org/
@@ -58,8 +58,8 @@ BuildRequires:	pkgconfig(openssl)
 BuildRequires:	pkgconfig(zlib)
 BuildRequires:	pkgconfig(libffi)
 
-Requires:	ruby >= 4.0.9
-Requires:	ruby < 4.1
+Requires:	ruby >= 4.1.0
+Requires:	ruby < 4.2
 Requires:	/usr/bin/python
 Requires:	postgresql-server
 Requires:	redis
